@@ -69,6 +69,7 @@
 
 ## 8. 實作照片
 ![防跌倒帽實體外側](docs/cap_outside.png)
+
 *圖 1：防跌倒帽實體外側（含 Nucleo-G474RE、HC-SR04、KY-006、OLED 與 MPU6050）*
 
 ![防跌倒帽實體內側](docs/cap_inside.png)
