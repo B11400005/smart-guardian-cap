@@ -2,7 +2,7 @@
 
 整合配戴偵測、超音波懸空避障、震動馬達與蜂鳴器分級警示，並具備姿態顯示、一鍵 SOS 求救與 UART 即時調參功能。
 
-- **示範影片**：https://youtube.com/shorts/rfu7uADFGH8?si=QrNJsUOX2N5uTeLA
+- **示範影片**：[https://youtube.com/shorts/rfu7uADFGH8?si=QrNJsUOX2N5uTeLA](https://www.youtube.com/watch?v=1WBlBWEiTSI)
 
 ## 1. 情境故事
 視障者與長輩在行走時，白手杖往往難以偵測到上方招牌、樹枝等懸空障礙物。本專題在帽體上整合配戴壓力感測、超音波測距、震動馬達與蜂鳴器：戴上帽子即自動啟動防護，障礙物靠近時以額頭震動與變頻蜂鳴提醒；緊急狀況時可一鍵按下 SOS 按鈕發出警報。
