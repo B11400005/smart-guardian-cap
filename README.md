@@ -73,6 +73,7 @@
 *圖 1：防跌倒帽實體外側（含 Nucleo-G474RE、HC-SR04、KY-006、OLED 與 MPU6050）*
 
 ![防跌倒帽實體內側](docs/cap_inside.png)
+
 *圖 2：防跌倒帽實體內側（RFP602 壓力感測片與震動馬達）*
 
 ![超音波 30cm 實測](docs/test_30cm.jpeg)
